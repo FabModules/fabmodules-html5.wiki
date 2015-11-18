@@ -33,19 +33,14 @@ In my case its /opt/fabmodules, and I'm creating it with sudo and I'm changing t
 At this point make sure you have wget installed. Start downloading the first file:
 
 	cd /opt/fabmodules
-	git clone 
-
-Now make it executable and run it:
-
-	chmod +x mod_get
-	./mod_get
+	git clone https://github.com/FabModules/fabmodules-html5.git fabmodules.org
 	
 If you followed all the instructions correctly you should now have inside /opt/fabmodules a folder named **fabmodules.org**.
 
 	cd fabmodules.org
 	
 
-You now need to copy it alogn with the mod_server folder to /usr/local/bin, make sure you use sudo if you don't have enough privileges. Also you need to make the mod_serve file executable:
+You now need to copy it along with the mod_server folder to /usr/local/bin, make sure you use sudo if you don't have enough privileges. Also you need to make the mod_serve file executable:
 
 	sudo cp -R mod_serve mod_server /usr/local/bin
 	sudo chmod +x /usr/local/bin/mod_serve
@@ -106,7 +101,7 @@ Create (with sudo/root) a new file named /etc/init/fabmodules.conf, and add insi
 	    export PATH=/usr/local/bin:/opt/local/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 	    export NODE_PATH=/usr/lib/nodejs:/usr/lib/node_modules:/usr/share/javascript
 	    # set to home directory of the user Meteor will be running as
-	    export PWD=/home/fabmoduels
+	    export PWD=/home/fabmodules
 	    export HOME=/home/fabmodules
 	    exec /usr/local/bin/mod_serve >> /home/fabmodules/fabmodules.log
 	end script
@@ -134,7 +129,7 @@ You can run your own webserver on the local folder. Assuming you have Python ins
 	
 The open the page http://localhost:8000
 
-### Using the CBA server
+### Using the GitHub server
 
 Open your browser on the http://fabmodules.org page and use the hosted version of the modules. 
 
