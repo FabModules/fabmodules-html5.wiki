@@ -4,7 +4,7 @@ This short tutorial shows how to setup the new HTML5-based version of Fab Module
 
 You can find the new modules at the following address
 
-[http://fabmodules.org/mods.html](http://fabmodules.org/mods.html)
+[https://github.com/fabmodules/fabmodules-html5]
 
 
 ## Pre-requisites
@@ -33,7 +33,7 @@ In my case its /opt/fabmodules, and I'm creating it with sudo and I'm changing t
 At this point make sure you have wget installed. Start downloading the first file:
 
 	cd /opt/fabmodules
-	wget http://fabmodules.org/mod_get
+	git clone 
 
 Now make it executable and run it:
 
