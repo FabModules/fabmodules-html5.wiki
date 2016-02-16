@@ -15,7 +15,8 @@ There are some pre-requisites
 
 - wget (apt-get install wget on a debian / ubuntu system)
 
-- node.js & npm (download from [nodejs.org](http://nodejs.org) and follow instructions there)
+- node.js & npm (download from [nodejs.org](http://nodejs.org) and follow instructions there) on ubuntu
+  apt-get install node-legacy npm 
 
 - Python
 
@@ -23,13 +24,17 @@ There are some pre-requisites
 
 	sudo pip install pyserial 
 
+- Python TKinter
+	sudo apt-get install python-tk
+
+
 ## Download instructions
 
 Open a terminal and cd to a folder where you like the fabmodules to be downloaded. 
 
 In my case its /home/fiore/. Make sure you can write to the folder if different from your home.
 
-        cd /home/fiore
+	cd /home/fiore
 	git clone https://github.com/FabModules/fabmodules-html5.git fabmodule
 	
 If you followed all the instructions correctly you should now have a fabmodules folder with all the necessary software.
@@ -38,14 +43,14 @@ Once in a while remember to git pull inside the folder so you get the latest sta
 
 ## Start Fab Modules Server
 
-You now can run the mod_serve,
+You now can run the mod_serve, installing the ws library dependency using npm first.
 
 	cd mod_server 
-        node mod_server.js
+	npm install ws           # needed only once 
+	node mod_server.js
 	listening for connections from 127.0.0.1 on 12345
 	
-You can install mod_serve on all machines where you have machines attached. Then from the Fab Modules interface type in your 
-server/port combination instead of 127.0.0.1:12345.
+You can install mod_serve on all machines where you have machines attached. Then from the Fab Modules interface type in your server/port combination instead of 127.0.0.1:12345.
 
 You can change the host and port inside the mod_server.js file, look at the top the two lines:
 
