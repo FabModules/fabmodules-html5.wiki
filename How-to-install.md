@@ -16,7 +16,7 @@ There are some pre-requisites
 - wget (apt-get install wget on a debian / ubuntu system)
 
 - node.js & npm (download from [nodejs.org](http://nodejs.org) and follow instructions there) on ubuntu
-  apt-get install node-legacy npm 
+  apt-get install nodejs-legacy npm 
 
 - Python
 
