@@ -36,8 +36,8 @@ In my case its /home/fiore/. Make sure you can write to the folder if different 
 
 	cd /home/fiore
 	git clone https://github.com/FabModules/fabmodules-html5.git fabmodules
-        cd fabmodules
-        npm install
+	cd fabmodules
+	npm install
 	
 If you followed all the instructions correctly you should now have a fabmodules folder with all the necessary software.
 
