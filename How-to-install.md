@@ -47,7 +47,7 @@ Once in a while remember to git pull inside the folder so you get the latest sta
 
 You now can run the mod_serve, make sure you installed the dependencies using npm install command above.
 
-        npm start
+	npm start
 	listening for connections from 127.0.0.1 on 12345
 	
 You can install mod_serve on all machines where you have machines attached. Then from the Fab Modules interface type in your server/port combination instead of 127.0.0.1:12345.
