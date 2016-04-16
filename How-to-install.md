@@ -35,7 +35,9 @@ Open a terminal and cd to a folder where you like the fabmodules to be downloade
 In my case its /home/fiore/. Make sure you can write to the folder if different from your home.
 
 	cd /home/fiore
-	git clone https://github.com/FabModules/fabmodules-html5.git fabmodule
+	git clone https://github.com/FabModules/fabmodules-html5.git fabmodules
+        cd fabmodules
+        npm install
 	
 If you followed all the instructions correctly you should now have a fabmodules folder with all the necessary software.
 
@@ -43,11 +45,9 @@ Once in a while remember to git pull inside the folder so you get the latest sta
 
 ## Start Fab Modules Server
 
-You now can run the mod_serve, installing the ws library dependency using npm first.
+You now can run the mod_serve, make sure you installed the dependencies using npm install command above.
 
-	cd mod_server 
-	npm install ws           # needed only once 
-	node mod_server.js
+        npm start
 	listening for connections from 127.0.0.1 on 12345
 	
 You can install mod_serve on all machines where you have machines attached. Then from the Fab Modules interface type in your server/port combination instead of 127.0.0.1:12345.
@@ -66,13 +66,9 @@ You can also change the port to any greater than 1024 (otherwise you must launch
 
 You can use the new Fab Modules in different ways:
 
-### Locally from a web server
+### Locally from the node web server
 
-You can run your own webserver on the local folder. Assuming you have Python installed just run inside the folder:
-
-	python -m SimpleHTTPServer
-	
-The open the page http://localhost:8000
+Open the page http://localhost:12345
 
 ### Using the GitHub server
 
@@ -83,6 +79,3 @@ Open your browser on the http://fabmodules.org page and use the hosted version o
 The file mod_settings contains the ports and speeds used for the modules operation. Make sure they match your actual devices.
 
 You can load your mod_settings using the last menu item appearing when you open the index.html page.
-
-
-
